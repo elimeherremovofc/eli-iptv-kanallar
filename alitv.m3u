@@ -8,7 +8,7 @@ https://live.itv.az/itv.m3u8
 #EXTINF:-1 tvg-name="Arb.az" group-title="Canlı Tvlər və YouTube", Arb
 https://operativmm.az/tvs/arb/stream5/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv 
-https://operativmm.az/tvs/xezer/stream/main_stream.m3u8
+https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Azad Azərbaycan Tv
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-name="CBCSPORT.az" group-title="Canlı Tvlər və YouTube", Cbc Sport Tv
@@ -77,7 +77,7 @@ https://live.itbtvlive.com/itbtvlive/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Könül Tv
 https://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Diginet Cinema AzTv
-https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
+
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Caspian Pulse 7/24
 https://www.youtube.com/embed/live_stream?channel=UCqU3RIrM8dTA2DJDjgVIRHA
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Elgiz Tv
@@ -529,8 +529,6 @@ https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
 https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel16.ru@SD" group-title="Canlı Tvlər və YouTube",К-16 Tv
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
-#EXTINF:-1 tvg-id="Crimea24.ru@SD" group-title="Canlı Tvlər və YouTube",Krım-24 Tv
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 #EXTINF:-1 tvg-id="Mir.ru@SD" group-title="Canlı Tvlər və YouTube",Mir Tv
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="Mir.ru@Plus7" group-title="Canlı Tvlər və YouTube",Mir +7 Tv
@@ -621,8 +619,6 @@ https://amchls.wns.live/hls/stream.m3u8
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="TropojaTelevizion.al@SD",Tropoja Televizion
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="Canal5TVChepes.ar@SD",Canal 5 Tv Chepes
-https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="Canal7Neuquen.ar@SD",Canal 7 Neuquén
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="XtremaAccion.ar@SD",Xtrema Accion
@@ -666,18 +662,12 @@ https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 http://88.212.7.14/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="Travelxp.in@Czechia",Travelxp Czechia
 http://88.212.7.14/live/travel_xp/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="Travelxp.in@Russia",Travelxp Russia
-http://stream.mcquack.net/451/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="AfarinTV.iq@SD",Afarin Tv
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="AlIraqia.iq@SD",Al Iraqia
-https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="AlghadeerTV.iq@SD",Alghadeer Tv
 https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="AVAFamily.ir@SD",Ava Family
 https://familyhls.avatv.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="iFilm2.ir@SD",iFilm 2
-https://live.presstv.co.uk/hls/ifilm2.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="iFilmArabic.ir@SD",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="iFilmEnglish.ir@SD",iFilm English
@@ -688,8 +678,6 @@ https://live.presstv.co.uk/hls/ifilmfa.m3u8
 http://185.9.2.18/chid_926/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="OXIRTV.ir@SD",Oxır Tv
 https://hls.oxir.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="PressTV.ir@SD",Press Tv
-https://live.presstv.co.uk/hls/presstv.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="RasoulallahTv.ir@HD",Rasoul Allah Tv
 https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="TBNNejatTV.ir@SD",TBN Nejat Tv
@@ -740,9 +728,6 @@ https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="StarPlus.uk@SD",Star Plus
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="CartoonNetworkCEE.uk@Germany",Cartoon Network CEE Germany
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://94.130.48.67:8042/stream/109/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="PortuguesaTelevision.ve@SD",Portu Tv
 https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
 
