@@ -101,6 +101,8 @@ https://www.youtube.com/live/tE2IcvzENxI?si=m4ZrCm7InV-L5eUG
 #EXTM3U
 #EXTINF:-1 tvg-id="ATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Atv_logo.png" group-title="Canlı Tvlər və YouTube", Atv
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Atv 2
+https://www.youtube.com/embed/live_stream?channel=UCUVZ7T_kwkxDOGFcDlFI-hg
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", A2 Tv
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",İmam Hüseyn Tv
@@ -134,7 +136,7 @@ https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-name="Tabii" tvg-logo="https://cms-tabii-assets.tabii.com/thumbnails/23963_781e9dee-cbd8-491a-b166-0b1df25b3bd0_720.jpeg" group-title="Canlı Tvlər və YouTube", Tabii Tv
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 #EXTINF:-1 tvg-name="TV 4" tvg-id="TV4.tr" tvg-logo="https://i.postimg.cc/FKkHW8KK/tv4.png" group-title="Canlı Tvlər və YouTube", Tv 4 
-https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="TRT TURK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-turk-tr.png" group-title="Canlı Tvlər və YouTube", Trt Türk 
 https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-name="TRT AVAZ" tvg-logo="https://i.ibb.co/Mnhmxsn/trt-avaz.png" group-title="Canlı Tvlər və YouTube", Trt Avaz  
@@ -142,7 +144,7 @@ https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="HABERTURK" group-title="Canlı Tvlər və YouTube", Habertürk Tv 
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="360" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/360-tr.png" group-title="Canlı Tvlər və YouTube", Tv 360 
-https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="BEYAZ TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/beyaz-tv-tr.png" group-title="Canlı Tvlər və YouTube", Beyaz Tv
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Cartoon Network
@@ -212,8 +214,6 @@ https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Anadolu Net Tv
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Erzurum Web Tv
-https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Es Tv
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Fb Tv
