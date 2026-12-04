@@ -92,6 +92,8 @@ https://www.youtube.com/embed/live_stream?channel=UCDy7cFjy7lpiHXwuy8zZxrg
 https://www.youtube.com/embed/live_stream?channel=UCZ4it9W_R5mGR--fqu94-Tw
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Yummy Girls 7/24
 https://www.youtube.com/live/tE2IcvzENxI?si=m4ZrCm7InV-L5eUG
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Btv Azərbaycan
+https://btvxeber.com/hls/live/index.m3u8?cookieCheck=1
 
 
 
@@ -99,9 +101,7 @@ https://www.youtube.com/live/tE2IcvzENxI?si=m4ZrCm7InV-L5eUG
 
                                                                                        TÜRK KANALLARI
 #EXTM3U
-#EXTINF:-1 tvg-id="ATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Atv_logo.png" group-title="Canlı Tvlər və YouTube", Atv
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Atv 2
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Atv
 https://www.youtube.com/embed/live_stream?channel=UCUVZ7T_kwkxDOGFcDlFI-hg
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", A2 Tv
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
