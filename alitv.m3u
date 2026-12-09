@@ -8,6 +8,8 @@ https://live.itv.az/itv.m3u8
 #EXTINF:-1 tvg-name="Arb.az" group-title="Canlı Tvlər və YouTube", Arb
 https://operativmm.az/tvs/arb/stream5/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv 
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Azad Azərbaycan Tv
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
@@ -76,6 +78,22 @@ https://arazhls.wns.live/hls/stream.m3u8
 https://live.itbtvlive.com/itbtvlive/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Könül Tv
 https://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
+#EXTINF:-1 tvg-id="BalacanTV.az@SD",Balacan TV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="Kanal65Music.az@SD",Kanal 65 Music
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="MusicAzerbaijan.az@SD",Music Azerbaijan
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 tvg-id="NowMusicAZ.az@SD",Now Music AZ
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="ShirvanTV.az@SD",Shirvan TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="SonUmidTV.az@SD",Son Umid TV
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="UlduzMusicAZ.az@SD",Ulduz Music AZ
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="MedeniyyetTV.az",Medeniyyet TV [Geo-blocked]
+http://185.32.44.154/medeniyyet/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Arb Music 7/24
 https://www.youtube.com/embed/live_stream?channel=UCRRS0AeUuwpN0jNwagu2hnQ
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Diginet Cinema AzTv
