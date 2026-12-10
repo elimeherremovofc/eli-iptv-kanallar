@@ -10,7 +10,7 @@ https://operativmm.az/tvs/arb/stream5/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv 
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://xezer.tvstream.az/hls/stream/index.m3u8
+
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Azad Azərbaycan Tv
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-name="CBCSPORT.az" group-title="Canlı Tvlər və YouTube", Cbc Sport Tv
