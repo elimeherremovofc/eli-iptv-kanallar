@@ -10,17 +10,17 @@ https://operativmm.az/tvs/arb/stream5/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv 
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Azad Azərbaycan Tv
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-name="CBCSPORT.az" group-title="Canlı Tvlər və YouTube", Cbc Sport Tv
-https://operativmm.az/tvs/cbcsport/stream3/stream.m3u8
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
 #EXTINF:-1 tvg-name="SPACETV.az" group-title="Canlı Tvlər və YouTube", Space Tv
 https://operativmm.az/tvs/space/stream8/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", İdman Tv 
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Mədəniyyət Tv
-
+https://str.yodacdn.net/medeniyyettele/tracks-v3a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Real Tv
 https://operativmm.az/tvs/realtv/stream2/stream.m3u8
 #EXTINF:-1 tvg-name="DUNYATV.az" group-title="Canlı Tvlər və YouTube", Dünya Tv
@@ -30,9 +30,11 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 tvg-name="AzstarTV.az" group-title="Canlı Tvlər və YouTube", Azstar Tv
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
 #EXTINF:-1 tvg-name="ELTV.az" group-title="Canlı Tvlər və YouTube", El Tv
-http://85.132.53.162:1935/live/eltv/playlist.m3u8
+https://live.eltv.az/live/eltv/chunklist_w541994359.m3u8
 #EXTINF:-1 tvg-name="KANALSTV.az" group-title="Canlı Tvlər və YouTube", Kanal S Tv
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+
+
 #EXTINF:-1 tvg-id="KapazTV.az@SD" group-title="Canlı Tvlər və YouTube", Kəpəz Tv
 http://85.132.78.122:8050/hls/stream/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Apa Tv
@@ -104,15 +106,22 @@ https://www.youtube.com/embed/live_stream?channel=UCfefDVHzb3iXEADNdrW-e3A
 https://www.youtube.com/embed/live_stream?channel=UCJpwai-h1JtA1Z-Zmn9qVsA
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Komedixana Tv
 https://www.youtube.com/embed/live_stream?channel=UCDy7cFjy7lpiHXwuy8zZxrg
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Söylemezsem Olmaz Tv
-https://www.youtube.com/embed/live_stream?channel=UCZ4it9W_R5mGR--fqu94-Tw
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Yummy Girls 7/24
-https://www.youtube.com/live/tE2IcvzENxI?si=m4ZrCm7InV-L5eUG
+https://www.youtube.com/embed/live_stream?channel=UC1O4qf-yCCY5GiIF5x3Hy0A
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Yummy Girls 1
+https://www.youtube.com/live/CTqqBQURbLo?si=e-E1u_5o7KyoVFCr
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Yummy Girls 2
+https://www.youtube.com/live/tBlI8JILCzQ?si=XWBKHauitdSwUpAo
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",KV 7/24
 https://www.youtube.com/embed/UFL5hjoJ4so?si=FVesRhTozJlhLUNn
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",KVP 7/24
-https://www.youtube.com/embed/fhaZPQTeLIA?si=sG7bjFtboixN5cE1
-
+https://www.youtube.com/live/UFL5hjoJ4so?si=bPWl_gW9Da2S9f_g
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",B Tv
+https://btvxeber.com/hls/live/main_stream.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",DMAX
+#EXTVLCOPT:http-referrer=https://tv.canlitvvolo.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yayin2.canlitv.fun/live/dmax.stream/playlist.m3u8
 
 
 
