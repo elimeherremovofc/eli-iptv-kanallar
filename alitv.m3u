@@ -115,23 +115,7 @@ https://btvxeber.com/hls/live/main_stream.m3u8
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Vostok Tv
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Catcast 50852" group-title="Canli",Catcast 50852
-#EXTVLCOPT:http-referrer=https://catcast.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://v2.catcast.tv/content/50852/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Catcast 50917 (Segment)" group-title="Canli",Catcast 50917 (Segment)
-#EXTVLCOPT:http-referrer=https://catcast.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://v2.catcast.tv/content/50917/seg-28241276-v1-a1.ts
-#EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Catcast 50688" group-title="Canli",Catcast 50688
-#EXTVLCOPT:http-referrer=https://catcast.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://v2.catcast.tv/content/50688/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Catcast Autopilot" group-title="Canli",Catcast Autopilot
-#EXTVLCOPT:http-referrer=https://catcast.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://autopilot.catcast.tv/mobile.m3u8
+
 
 
 
