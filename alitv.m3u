@@ -115,6 +115,9 @@ https://btvxeber.com/hls/live/main_stream.m3u8
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Vostok Tv
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Live Tv Az
+https://tv.mobyservice.ru/livetv/tracks-v1/index.fmp4.m3u8
+
 
 
 
