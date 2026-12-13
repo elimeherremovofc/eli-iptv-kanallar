@@ -9,7 +9,7 @@ https://live.itv.az/itv.m3u8
 https://operativmm.az/tvs/arb/stream5/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv 
 https://operativmm.az/tvs/xezer/stream/stream.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube", Azad Azərbaycan Tv
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube", Atv Azərbaycan
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-name="CBCSPORT.az" group-title="Canlı Tvlər və YouTube", Cbc Sport Tv
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
@@ -44,6 +44,7 @@ https://operativmm.az/tvs/arb24/stream/stream.m3u8
 
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Naxçıvan Tv
 #EXTVLCOPT:http-referrer=https://yoda.az/
+
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Biznes Tv
 https://www.youtube.com/embed/live_stream?channel=UCWSj5oxUTsPegZ7Pd36_cQg
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Kanal 35 Tv
@@ -59,7 +60,7 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/360
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Günaz Tv
 https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",KN Music Tv
-https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Show Plus Tv
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Hadi 3 Tv
@@ -68,12 +69,12 @@ https://newyork.zeuscdn724.com/H3/index.m3u8
 https://www.youtube.com/embed/live_stream?channel=UCXaVA4tG5oabZkgl8e80oOw
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tmb Azərbaycan Tv
 
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Araz News Tv
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Araz News
 https://arazhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",İtb Tv
 https://live.itbtvlive.com/itbtvlive/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Könül Tv
-https://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
+https://cdn4.yayin.com.tr/konultvazerbaijan/kaynak-fmp4.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Balacan Tv
 https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Music
@@ -84,7 +85,7 @@ https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Şirvan Tv
 https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Son Umid Tv
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Son Ümid Tv
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Ulduz Music Az
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
@@ -110,6 +111,27 @@ https://www.youtube.com/embed/UFL5hjoJ4so?si=FVesRhTozJlhLUNn
 https://www.youtube.com/embed/pyCY_0CGtQY?si=UZnxUxSBHcfue7oK
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",B Tv
 https://btvxeber.com/hls/live/main_stream.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tv 6
+https://cdn4.yayin.com.tr/channel6tv/index.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Vostok Tv
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Catcast 50852" group-title="Canli",Catcast 50852
+#EXTVLCOPT:http-referrer=https://catcast.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://v2.catcast.tv/content/50852/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Catcast 50917 (Segment)" group-title="Canli",Catcast 50917 (Segment)
+#EXTVLCOPT:http-referrer=https://catcast.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://v2.catcast.tv/content/50917/seg-28241276-v1-a1.ts
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Catcast 50688" group-title="Canli",Catcast 50688
+#EXTVLCOPT:http-referrer=https://catcast.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://v2.catcast.tv/content/50688/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Catcast Autopilot" group-title="Canli",Catcast Autopilot
+#EXTVLCOPT:http-referrer=https://catcast.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://autopilot.catcast.tv/mobile.m3u8
 
 
 
