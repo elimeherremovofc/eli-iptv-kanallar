@@ -110,13 +110,18 @@ https://www.youtube.com/embed/UFL5hjoJ4so?si=FVesRhTozJlhLUNn
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",KVP 7/24
 https://www.youtube.com/embed/pyCY_0CGtQY?si=UZnxUxSBHcfue7oK
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",B Tv
-https://btvxeber.com/hls/live/main_stream.m3u8
+https://btvxeber.com/hls/live/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tv 6
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Vostok Tv
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Live Tv Az
-https://tv.mobyservice.ru/livetv/tracks-v1/index.fmp4.m3u8
+https://tv.mobyservice.ru/livetv-web/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Cizgi Film
+https://v2.catcast.tv/content/51749/seg-28250670-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Azərbaycan Sinema
+https://v2.catcast.tv/content/50929/seg-28250691-v1-a1/index.m3u8
+
 
 
 
