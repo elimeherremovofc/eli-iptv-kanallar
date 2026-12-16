@@ -18,7 +18,7 @@ https://operativmm.az/tvs/space/stream8/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", İdman Tv 
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Mədəniyyət Tv
-https://str.yodacdn.net/medeniyyettele/tracks-v3a1/mono.ts.m3u8
+https://str.yodacdn.net/medeniyyettele/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Real Tv
 https://operativmm.az/tvs/realtv/stream2/stream.m3u8
 #EXTINF:-1 tvg-name="DUNYATV.az" group-title="Canlı Tvlər və YouTube", Dünya Tv
@@ -43,7 +43,6 @@ https://operativmm.az/tvs/arb24/stream/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Arb Günəş 
 
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Naxçıvan Tv
-#EXTVLCOPT:http-referrer=https://yoda.az/
 
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Biznes Tv
 https://www.youtube.com/embed/live_stream?channel=UCWSj5oxUTsPegZ7Pd36_cQg
@@ -74,11 +73,9 @@ https://arazhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",İtb Tv
 https://live.itbtvlive.com/itbtvlive/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Könül Tv
-https://cdn4.yayin.com.tr/konultvazerbaijan/kaynak-fmp4.m3u8
+https://cdn4.yayin.com.tr/konultvazerbaijan/kaynak.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Arb Music 7/24
 https://www.youtube.com/embed/live_stream?channel=UCRRS0AeUuwpN0jNwagu2hnQ
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Diginet Cinema AzTv
-
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Caspian Pulse 7/24
 https://www.youtube.com/embed/live_stream?channel=UCqU3RIrM8dTA2DJDjgVIRHA
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Elgiz Tv
@@ -99,6 +96,8 @@ https://www.youtube.com/embed/pyCY_0CGtQY?si=UZnxUxSBHcfue7oK
 https://btvxeber.com/hls/live/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tv 6
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Max Music Az
+https://cdn4.yayin.com.tr/maxtv/kaynak.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Balacan Tv
 https://v2.catcast.tv/content/50634/seg-28250879-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Music
@@ -131,11 +130,6 @@ https://v2.catcast.tv/content/50550/seg-28253499-v1-a1/index.m3u8
 https://v2.catcast.tv/content/50472/seg-28253512-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Vətəndaş A
 https://v2.catcast.tv/content/50250/seg-28253534-v1-a1/index.m3u8
-
-
-
-
-
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Maşa və Ayı
 https://v2.catcast.tv/content/50560/seg-28252242-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Bu Şəhərdə 1
@@ -202,7 +196,7 @@ https://v2.catcast.tv/content/50271/seg-28253113-v1-a1/index.m3u8
 https://v2.catcast.tv/content/54202/seg-28253143-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",İpman
 https://v2.catcast.tv/content/50754/seg-28253166-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Ben 10
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Cizgi Filmler
 https://v2.catcast.tv/content/51280/seg-28253175-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Madagaskar
 https://v2.catcast.tv/content/50954/seg-28253189-v1-a1/index.m3u8
