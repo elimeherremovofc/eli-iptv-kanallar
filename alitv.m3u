@@ -89,7 +89,7 @@ https://www.youtube.com/embed/UFL5hjoJ4so?si=FVesRhTozJlhLUNn
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",KVP 7/24
 https://www.youtube.com/embed/pyCY_0CGtQY?si=UZnxUxSBHcfue7oK
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",B Tv
-https://btvxeber.com/hls/live/index.m3u8
+https://btvxeber.com/hls/live/main_stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tv 6
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Max Music Az
@@ -108,17 +108,19 @@ https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
 https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Son Ümid Tv
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
-
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Ulduz Music Az
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Vostok Tv
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Live Tv Az
 https://tv.mobyservice.ru/livetv-web/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",İsmayıllı Tv
+https://stream-214680.castr.net/65dcad91056e0edda4cbce91/live_4a816ff0d7c511eeab33e1cc20aaf5d7/index.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Mahnı Tv
+https://mahnitvonline.xyz/mahnitv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Tv +
 https://v2.catcast.tv/content/47437/seg-28250855-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Klassika Az
-
 https://v2.catcast.tv/content/51778/seg-28253099-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Stv
 https://v2.catcast.tv/content/50550/seg-28253499-v1-a1/index.m3u8
@@ -126,9 +128,6 @@ https://v2.catcast.tv/content/50550/seg-28253499-v1-a1/index.m3u8
 https://v2.catcast.tv/content/50472/seg-28253512-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Maşa və Ayı
 https://v2.catcast.tv/content/50560/seg-28252242-v1-a1/index.m3u8
-
-
-
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Komedi Filmlər
 https://v2.catcast.tv/content/50370/seg-28250761-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Bozbaş Pictures
