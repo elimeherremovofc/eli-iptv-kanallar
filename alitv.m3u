@@ -18,7 +18,7 @@ https://operativmm.az/tvs/space/stream8/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", İdman Tv 
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Mədəniyyət Tv
-https://medeniyyettv.vercel.app/
+https://raw.githubusercontent.com/elimeherremovofc/medeniyyettv/refs/heads/main/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Real Tv
 https://operativmm.az/tvs/realtv/stream2/stream.m3u8
 #EXTINF:-1 tvg-name="DUNYATV.az" group-title="Canlı Tvlər və YouTube", Dünya Tv
@@ -94,8 +94,6 @@ https://btvxeber.com/hls/live/main_stream.m3u8
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Max Music Az
 https://cdn4.yayin.com.tr/maxtv/kaynak.m3u8
-
-
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Balacan Tv
 https://v2.catcast.tv/content/50634/seg-28250879-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Music
