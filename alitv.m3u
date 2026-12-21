@@ -178,15 +178,16 @@ https://v2.catcast.tv/content/51325/seg-28251158-v1-a1/index.m3u8
                                                                                        TÜRK KANALLARI
 #EXTM3U
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Atv
-https://www.youtube.com/embed/live_stream?channel=UCUVZ7T_kwkxDOGFcDlFI-hg
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", A2 Tv
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",İmam Hüseyn Tv
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/alzahrapublish/alzahra_720p/chunks.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tmb Türk TV
-
+#EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" group-title="Canlı Tvlər və YouTube",Spacetoon Türk
+#EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="STAR TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/star-tv-tr.png" group-title="Canlı Tvlər və YouTube", Star Tv
-https://www.youtube.com/embed/live_stream?channel=UCsFINj3y7SjBaeUxiSdRjlA
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 tvg-id="SHOW TV.tr" tvg-logo="https://dsmart-static-v2.ercdn.net//resize-width/400/content/E/aM/11889/Thumbnail.png" group-title="Canlı Tvlər və YouTube", Show Tv
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Show Max Tv
@@ -376,6 +377,8 @@ https://tv-trt2.medya.trt.com.tr/master.m3u8
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="CNNTurk.tr@SD",CNN Türk
 http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-id="OBBTV.tr@SD" group-title="Canlı Tvlər və YouTube",OBB Tv
+https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Ezel 7/24
 https://www.youtube.com/embed/live_stream?channel=UC82UK_P4DuDZ42Q0SHcey1w
 #EXTINF:-1 tvg-name="Yayım 1" group-title="Canlı Tvlər və YouTube", Kurtlar Vadisi Pusu 7/24
@@ -586,6 +589,7 @@ https://www.youtube.com/live/d4_VvTXo62A
 https://www.youtube.com/live/uPsMXDQg-eU
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Yanan Ateş 7/24
 https://www.youtube.com/embed/WLJR0x3SeAg?si=7V5Mee2rlEg-Ew68
+
 
                                                                                       XARİCİ KANALLAR
 #EXTM3U
