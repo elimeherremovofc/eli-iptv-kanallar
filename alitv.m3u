@@ -170,6 +170,13 @@ https://v2.catcast.tv/content/50471/seg-28251378-v1-a1/index.m3u8
 https://v2.catcast.tv/content/54202/seg-28251098-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Peaky Brinders
 https://v2.catcast.tv/content/51325/seg-28251158-v1-a1/index.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-name="Qafqaz" group-title="TV",Qafqaz
+#EXTVLCOPT:http-referrer=https://yodaplayer.yodacdn.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://str.yodacdn.net/qafkaz/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="MedeniyyetTV.az",Medeniyyet TV [Geo-blocked]
+http://185.32.44.154/medeniyyet/index.m3u8
 
 
 
@@ -181,7 +188,7 @@ https://v2.catcast.tv/content/51325/seg-28251158-v1-a1/index.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", A2 Tv
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",İmam Hüseyn Tv
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Zehra Tv
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/alzahrapublish/alzahra_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" group-title="Canlı Tvlər və YouTube",Spacetoon Türk
 #EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
