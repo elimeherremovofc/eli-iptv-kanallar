@@ -170,13 +170,6 @@ https://v2.catcast.tv/content/50471/seg-28251378-v1-a1/index.m3u8
 https://v2.catcast.tv/content/54202/seg-28251098-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Peaky Brinders
 https://v2.catcast.tv/content/51325/seg-28251158-v1-a1/index.m3u8
-#EXTM3U
-#EXTINF:-1 tvg-name="Qafqaz" group-title="TV",Qafqaz
-#EXTVLCOPT:http-referrer=https://yodaplayer.yodacdn.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://str.yodacdn.net/qafkaz/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="MedeniyyetTV.az",Medeniyyet TV [Geo-blocked]
-http://185.32.44.154/medeniyyet/index.m3u8
 
 
 
@@ -389,7 +382,7 @@ https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Ezel 7/24
 https://www.youtube.com/embed/live_stream?channel=UC82UK_P4DuDZ42Q0SHcey1w
 #EXTINF:-1 tvg-name="Yayım 1" group-title="Canlı Tvlər və YouTube", Kurtlar Vadisi Pusu 7/24
-https://www.youtube.com/embed/live_stream?channel=UCz1UfNp9VFp9R1HEFn5PY5A
+channel=UCz1UfNp9VFp9R1HEFn5PY5A
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Mr. Bean Classic 7/24
 https://www.youtube.com/embed/live_stream?channel=UCEwIUtFBhaI2L2PuKv0KL2g
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Yeşilçam 7/24
