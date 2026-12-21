@@ -1,0 +1,57 @@
+name: Sync alitv.m3u
+
+on:
+  push:
+    paths:
+      - "sources.json"
+  repository_dispatch:
+    types: [update-token]
+  workflow_dispatch:
+    inputs:
+      channel_id:
+        description: "Kanal ID (məs: qafkaz)"
+        required: true
+        default: "qafkaz"
+      token:
+        description: "Yeni token"
+        required: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Apply incoming token if provided
+        env:
+          INPUT_ID: ${{ github.event.inputs.channel_id || github.event.client_payload.id }}
+          INPUT_TOKEN: ${{ github.event.inputs.token || github.event.client_payload.token }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const id = (process.env.INPUT_ID || "").trim();
+            const token = (process.env.INPUT_TOKEN || "").trim();
+            if (!id || !token) process.exit(0);
+            const data = JSON.parse(fs.readFileSync("sources.json", "utf8"));
+            const ch = (data.channels || []).find(x => x.id === id);
+            if (!ch) { console.error("Kanal tapılmadı:", id); process.exit(1); }
+            ch.token = token;
+            fs.writeFileSync("sources.json", JSON.stringify(data, null, 2) + "\n");
+          '
+
+      - name: Build alitv.m3u
+        run: node scripts/sync-m3u.mjs
+
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.json alitv.m3u
+          git diff --staged --quiet || git commit -m "chore: sync yoda token and alitv.m3u"
+          git push
