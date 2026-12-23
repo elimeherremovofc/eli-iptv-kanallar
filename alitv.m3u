@@ -63,17 +63,13 @@ https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Show Plus Tv
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Hadi 3 Tv
-https://newyork.zeuscdn724.com/H3/index.m3u8
+https://bucharest.zeuscdn724.com/lb0/H3/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",R Tv
 https://www.youtube.com/embed/live_stream?channel=UCXaVA4tG5oabZkgl8e80oOw
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tmb Azərbaycan Tv
-
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Araz News
 https://arazhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",İtb Tv
-https://live.itbtvlive.com/itbtvlive/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Könül Tv
-https://cdn4.yayin.com.tr/konultvazerbaijan/kaynak.m3u8
+https://cdn4.yayin.com.tr/konultvazerbaijan/video.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Caspian Pulse 7/24
 https://www.youtube.com/embed/live_stream?channel=UCqU3RIrM8dTA2DJDjgVIRHA
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Elgiz Tv
@@ -89,15 +85,11 @@ https://www.youtube.com/embed/UFL5hjoJ4so?si=FVesRhTozJlhLUNn
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",KVP 7/24
 https://www.youtube.com/embed/pyCY_0CGtQY?si=UZnxUxSBHcfue7oK
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",B Tv
-https://btvxeber.com/hls/live/main_stream.m3u8
+https://btvxeber.com/hls/live_720/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tv 6
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Max Music Az
 https://cdn4.yayin.com.tr/maxtv/kaynak.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Balacan Tv
-https://v2.catcast.tv/content/50634/seg-28250879-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Music
-https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Music Azerbaijan
 https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Now Music Az
@@ -112,40 +104,26 @@ https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Live Tv Az
 https://tv.mobyservice.ru/livetv-web/tracks-v1a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",İsmayıllı Tv
-https://stream-214680.castr.net/65dcad91056e0edda4cbce91/live_4a816ff0d7c511eeab33e1cc20aaf5d7/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Mahnı Tv
 https://mahnitvonline.xyz/mahnitv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Tv +
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Kanal 65 Tv
 https://v2.catcast.tv/content/47437/seg-28250855-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Klassika Az
 https://v2.catcast.tv/content/51778/seg-28253099-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Stv
 https://v2.catcast.tv/content/50550/seg-28253499-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Film Az
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Filmlər Azərbaycan
 https://v2.catcast.tv/content/50472/seg-28253512-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Maşa və Ayı
-https://v2.catcast.tv/content/50560/seg-28252242-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Komedi Filmlər
 https://v2.catcast.tv/content/50370/seg-28250761-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Bozbaş Pictures
 https://v2.catcast.tv/content/50393/seg-28251091-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Cizgi Film
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Cizgi Filmlər
 https://v2.catcast.tv/content/51749/seg-28250670-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Azərbaycan Sinema
-https://v2.catcast.tv/content/50929/seg-28250691-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Retro Filmlər
 https://v2.catcast.tv/content/50852/seg-28250710-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Az Sinema 1
-https://v2.catcast.tv/content/50472/seg-28250754-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Az Sinema 2
-https://v2.catcast.tv/content/50889/seg-28251010-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Az Sinema 3
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Az Sinema
 https://v2.catcast.tv/content/50917/seg-28251025-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Az Sinema 4
-https://v2.catcast.tv/content/50926/seg-28251392-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Az Sinema 5
-https://v2.catcast.tv/content/50924/seg-28251402-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Sirius City Az
 https://v2.catcast.tv/content/51844/seg-28253376-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Nature Tv
@@ -159,11 +137,7 @@ https://v2.catcast.tv/content/50786/seg-28253468-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Sinema 1
 https://v2.catcast.tv/content/50783/seg-28250865-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Sinema 2
-https://v2.catcast.tv/content/50564/seg-28250933-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Sinema 3
 https://v2.catcast.tv/content/50690/seg-28251074-v1-a1/index.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Filmler 
-https://v2.catcast.tv/content/50471/seg-28251378-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Tabiat Tv
 https://v2.catcast.tv/content/54202/seg-28251098-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Peaky Brinders
@@ -343,7 +317,7 @@ https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="HaberGlobal.tr@SD",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="IcelTV.tr@SD",Icel Tv
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="IcelTV.tr@SD",İçel Tv
 https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="Kanal23.tr@SD",Kanal 23
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
@@ -611,8 +585,12 @@ https://iptv.prosto.tv/ch120/index.m3u8
 #EXTINF:-1 tvg-id="SochiLive.ru@HD" group-title="Canlı Tvlər və YouTube",Soçi Tv
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SochiLive.ru@HD" group-title="Canlı Tvlər və YouTube",Rossiya 1
+#EXTVLCOPT:http-referrer=https://live.smotrim.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 #EXTINF:-1 tvg-id="SochiLive.ru@HD" group-title="Canlı Tvlər və YouTube",Rossiya 24
+#EXTVLCOPT:http-referrer=https://live.smotrim.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 tvg-id="AISTTV.ru@SD" group-title="Canlı Tvlər və YouTube",Аyst Тv
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
@@ -700,8 +678,6 @@ https://amchls.wns.live/hls/stream.m3u8
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="TropojaTelevizion.al@SD",Tropoja Televizion
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="Canal7Neuquen.ar@SD",Canal 7 Neuquén
-https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="RedBullTV.at@UK",Red Bull Tv Uk
 https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="RedBullTV.at@US",Red Bull Tv Us
@@ -744,7 +720,7 @@ http://185.9.2.18/chid_926/index.m3u8
 https://hls.oxir.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="TBNNejatTV.ir@SD",TBN Nejat Tv
 https://hls.nejat.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="YourTimeTV.ir@SD",YourTime Tv
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="YourTimeTV.ir@SD",Your Time Tv
 https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube" tvg-id="ArkoTV.ir@SD",Arko TV
 https://arkhls.wns.live/hls/stream.m3u8
