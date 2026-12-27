@@ -7,8 +7,8 @@ https://operativmm.az/tvs/az/stream9/stream.m3u8
 https://live.itv.az/itv.m3u8
 #EXTINF:-1 tvg-name="Arb.az" group-title="Canlı Tvlər və YouTube", Arb
 
-#EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv -
-https://medeniyyet.tvstream.az/hls/stream10/7628365f82f5/stream.m3u8
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube", Xəzər Tv
+
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube", Atv Azərbaycan
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-name="CBCSPORT.az" group-title="Canlı Tvlər və YouTube", Cbc Sport Tv
