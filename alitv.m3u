@@ -142,8 +142,8 @@ https://v2.catcast.tv/content/50690/seg-28251074-v1-a1/index.m3u8
 https://v2.catcast.tv/content/54202/seg-28251098-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Canlı Tvlər və YouTube",Peaky Brinders
 https://v2.catcast.tv/content/51325/seg-28251158-v1-a1/index.m3u8
-
-
+#EXTINF:-1 group-title="Canlı Tvlər və YouTube",Xezer 2
+https://raw.githubusercontent.com/elimeherremovofc/tvplaylist/refs/heads/main/playlist.m3u
 
 
 
